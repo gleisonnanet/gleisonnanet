@@ -12,7 +12,7 @@
 
 ### 🤖 Hoje
 
-Desenvolvo soluções de **robótica e inteligência artificial** na **Autoria**, parceira da **UBTECH** no Brasil: robôs humanoides conectados a um servidor de frota de IA, comandos de voz, visão computacional e agentes inteligentes.
+Desenvolvo soluções de **robótica e inteligência artificial** em parceria com **Autoria**, parceira da **UBTECH** no Brasil: robôs humanoides conectados a um servidor de frota de IA, comandos de voz, visão computacional e agentes inteligentes.
 
 Mais de 15 anos construindo sistemas completos, do hardware ao software, sempre um passo antes das tendências.
 
